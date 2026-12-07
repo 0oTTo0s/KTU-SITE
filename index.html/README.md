@@ -13,7 +13,7 @@ Ad Soyad: Emirhan Külekçi
 Ad Soyad: Tuncay Doğan Yılmaz
 Öğrenci Numarası: 445246
 
-Görev Dağılımı: Yarı yarıya %50 Emirhan KÜLEKÇİ, %50 Tuncay Doğan YILMAZ Beraber promtları yazıp visual studio coda yazdık.
+Görev Dağılımı: Yarı yarıya %50 Emirhan KÜLEKÇİ, %50 Tuncay Doğan YILMAZ Karışık beraber yapıldı ortak pay
 
 Proje Kapsamı ve Sayfa Yapısı:
 
