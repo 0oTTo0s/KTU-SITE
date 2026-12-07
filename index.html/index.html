@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karadeniz Teknik Üniversitesi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- ZORUNLU: Video Üzerinde Şeffaf Header -->
+    <header class="site-header header-seffaf">
+        <div class="container header-icerik">
+            
+            <!-- SOL: Logo + Başlık + Keşfet Açılır Menüsü -->
+            <div class="header-sol">
+                <a href="index.html" class="logo">
+                    <img src="img/ktu-logo.png" alt="KTÜ Logosu" class="logo-img">
+                    <span class="logo-kisaltma">KTÜ</span>
+                    <span class="logo-metin">KARADENİZ TEKNİK<br>ÜNİVERSİTESİ</span>
+                </a>
+
+                <div class="acilir-menu">
+                    <button class="acilir-btn" type="button">Keşfet ▾</button>
+                    <ul class="acilir-icerik">
+                        <li><a href="tarihce.html">Kurumsal Tarihçe</a></li>
+                        <li><a href="#fakulteler">Fakülteler Vitrini</a></li>
+                        <li><a href="haberler.html">Haberler ve Duyurular</a></li>
+                        <li><a href="#sayilarla-ktu">Sayılarla KTÜ</a></li>
+                        <li><a href="#hizli-erisim">Hızlı Erişim</a></li>
+                        <li><a href="iletisim.html">İletişim Formu</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- SAĞ: Ana Menü + Sağ Üst Fakülteler Açılır Menüsü -->
+            <div class="header-sag">
+                <nav class="ana-menu">
+                    <ul>
+                        <li><a href="index.html" class="aktif">Ana Sayfa</a></li>
+                        <li><a href="tarihce.html">Tarihçe</a></li>
+                        <li><a href="haberler.html">Haberler</a></li>
+                        <li><a href="iletisim.html">İletişim</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Sağ Üst Köşe: Fakülteler Açılır Menüsü -->
+                <div class="fakulte-menu">
+                    <button class="fakulte-btn" type="button">Fakülteler ▾</button>
+                    <ul class="fakulte-menu-icerik">
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ İktisadi ve İdari Bilimler Fak.</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="ybs.html" class="ybs-link">Yönetim Bilişim Sistemleri (YBS)</a></li>
+                                <li><a href="#">İşletme</a></li>
+                                <li><a href="#">İktisat</a></li>
+                                <li><a href="#">Maliye</a></li>
+                                <li><a href="#">Uluslararası İlişkiler</a></li>
+                                <li><a href="#">Ekonometri</a></li>
+                                <li><a href="#">Kamu Yönetimi</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Mühendislik Fakültesi</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Bilgisayar Mühendisliği</a></li>
+                                <li><a href="#">Yazılım Mühendisliği</a></li>
+                                <li><a href="#">Elektrik-Elektronik Müh.</a></li>
+                                <li><a href="#">İnşaat Mühendisliği</a></li>
+                                <li><a href="#">Makine Mühendisliği</a></li>
+                                <li><a href="#">Endüstri Mühendisliği</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Tıp Fakültesi</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Temel Tıp Bilimleri</a></li>
+                                <li><a href="#">Dahili Tıp Bilimleri</a></li>
+                                <li><a href="#">Cerrahi Tıp Bilimleri</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Mimarlık Fakültesi</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Mimarlık</a></li>
+                                <li><a href="#">İç Mimarlık</a></li>
+                                <li><a href="#">Şehir ve Bölge Planlama</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Fen Fakültesi</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Matematik</a></li>
+                                <li><a href="#">Fizik</a></li>
+                                <li><a href="#">Kimya</a></li>
+                                <li><a href="#">Biyoloji</a></li>
+                                <li><a href="#">İstatistik ve Bilgisayar Bil.</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Edebiyat Fakültesi</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Türk Dili ve Edebiyatı</a></li>
+                                <li><a href="#">Tarih</a></li>
+                                <li><a href="#">İngiliz Dili ve Edebiyatı</a></li>
+                                <li><a href="#">Psikoloji</a></li>
+                                <li><a href="#">Sosyoloji</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Orman Fakültesi</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Orman Mühendisliği</a></li>
+                                <li><a href="#">Orman Endüstri Müh.</a></li>
+                                <li><a href="#">Peyzaj Mimarlığı</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Diş Hekimliği Fakültesi</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Klinik Bilimler</a></li>
+                                <li><a href="#">Temel Bilimler</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Eczacılık Fakültesi</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Temel Eczacılık Bilimleri</a></li>
+                                <li><a href="#">Eczacılık Meslek Bilimleri</a></li>
+                                <li><a href="#">Eczacılık Teknolojisi</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Sağlık Bilimleri Fakültesi</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Hemşirelik</a></li>
+                                <li><a href="#">Sağlık Yönetimi</a></li>
+                                <li><a href="#">Beslenme ve Diyetetik</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Sürmene Deniz Bilimleri Fak.</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Deniz Ulaştırma İşletme Müh.</a></li>
+                                <li><a href="#">Gemi İnşaatı ve Mak. Müh.</a></li>
+                                <li><a href="#">Denizcilik İşletmeleri Yön.</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Of Teknoloji Fakültesi</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Yazılım Mühendisliği</a></li>
+                                <li><a href="#">Enerji Sistemleri Müh.</a></li>
+                                <li><a href="#">Elektronik ve Haberleşme Müh.</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+        <!-- ZORUNLU: Tam Ekran Hero Video -->
+        <section class="hero">
+            <video class="hero-video" autoplay muted loop playsinline>
+                <source src="video/ktu-hero.mp4" type="video/mp4">
+                Tarayıcınız video etiketini desteklemiyor.
+            </video>
+            <div class="hero-overlay"></div>
+            <div class="hero-icerik container">
+                <span class="hero-etiket">1955'TEN BERİ</span>
+                <h1>Bilim, Teknoloji ve<br>Geleceğin Öncüsü</h1>
+                <p>Karadeniz'in köklü araştırma üniversitesiyle geleceğinizi şekillendirin.</p>
+                <div class="hero-butonlar">
+                    <a href="tarihce.html" class="btn btn-ana">Üniversitemizi Keşfet</a>
+                    <a href="iletisim.html" class="btn btn-cerceve">Bize Ulaşın</a>
+                </div>
+            </div>
+        </section>
+
+        
+        <!-- SEÇMELİ 1: Videonun Altına Binen Hızlı Erişim Şeridi -->
+        <section id="hizli-erisim" class="hizli-erisim-sarici container">
+            <div class="hizli-erisim-grid">
+                <a href="obs.html" class="hizli-kutu">
+                    <span class="kutu-no">01</span>
+                    <h3>Öğrenci Bilgi Sistemi</h3>
+                    <p>Ders kaydı, notlar ve belgeler</p>
+                </a>
+                <a href="akademik-takvim.html" class="hizli-kutu">
+                    <span class="kutu-no">02</span>
+                    <h3>Akademik Takvim</h3>
+                    <p>2026-2027 eğitim dönemi tarihleri</p>
+                </a>
+                <a href="kutuphane.html" class="hizli-kutu">
+                    <span class="kutu-no">03</span>
+                    <h3>Kütüphane</h3>
+                    <p>7/24 açık kaynak ve veri tabanları</p>
+                </a>
+                <a href="yemek-listesi.html" class="hizli-kutu">
+                    <span class="kutu-no">04</span>
+                    <h3>Yemek Listesi</h3>
+                    <p>Kampüs yemekhanesi günlük menü</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- SEÇMELİ 2: Haberler & Duyurular -->
+        <section class="bolum container">
+            <div class="bolum-baslik-satir">
+                <div>
+                    <span class="ust-baslik">KAMPÜSTEN GÜNCEL</span>
+                    <h2>Haberler ve Duyurular</h2>
+                </div>
+                <a href="haberler.html" class="tumunu-gor">Tüm Haberler →</a>
+            </div>
+
+            <div class="grid-3">
+                <article class="editoryal-kart">
+                    <div class="kart-ust-cizgi"></div>
+                    <span class="kart-tarih">20 KASIM 2026</span>
+                    <h3>2026-2027 Akademik Yılı Açılış Töreni Gerçekleşti</h3>
+                    <p>Osman Turan Kültür ve Kongre Merkezi'nde düzenlenen açılış törenine akademisyenler ve öğrenciler yoğun ilgi gösterdi.</p>
+                    <a href="haberler.html" class="kart-link">Detayları İncele →</a>
+                </article>
+
+                <article class="editoryal-kart">
+                    <div class="kart-ust-cizgi"></div>
+                    <span class="kart-tarih">14 KASIM 2026</span>
+                    <h3>TÜBİTAK Projelerinde Büyük Başarı</h3>
+                    <p>Mühendislik Fakültesi öğrencilerimizin hazırladığı 5 farklı proje TÜBİTAK tarafından desteklenmeye hak kazandı.</p>
+                    <a href="haberler.html" class="kart-link">Detayları İncele →</a>
+                </article>
+
+                <article class="editoryal-kart">
+                    <div class="kart-ust-cizgi"></div>
+                    <span class="kart-tarih">05 KASIM 2026</span>
+                    <h3>Kariyer Günleri ve Sektör Buluşmaları</h3>
+                    <p>Türkiye'nin önde gelen teknoloji ve sanayi firmaları, öğrencilerimizle kampüste bir araya geliyor.</p>
+                    <a href="haberler.html" class="kart-link">Detayları İncele →</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- SEÇMELİ 3: Sayılarla KTÜ -->
+        <section id="sayilarla-ktu" class="bolum sayilarla-ktu">
+            <div class="container">
+                <div class="sayilar-grid">
+                    <div class="istatistik">
+                        <strong>12</strong>
+                        <span>Fakülte</span>
+                    </div>
+                    <div class="istatistik">
+                        <strong>6</strong>
+                        <span>Enstitü</span>
+                    </div>
+                    <div class="istatistik">
+                        <strong>30.000+</strong>
+                        <span>Öğrenci</span>
+                    </div>
+                    <div class="istatistik">
+                        <strong>1955</strong>
+                        <span>Kuruluş Yılı</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇMELİ 4: Fakülteler Vitrini -->
+        <section id="fakulteler" class="bolum container">
+            <div class="bolum-baslik-satir">
+                <div>
+                    <span class="ust-baslik">AKADEMİK BİRİMLER</span>
+                    <h2>Öne Çıkan Fakülteler</h2>
+                </div>
+            </div>
+            <div class="grid-3">
+                <div class="fakulte-kart">
+                    <h3>İktisadi ve İdari Bilimler Fak.</h3>
+                    <p>Yönetim Bilişim Sistemleri (YBS), İşletme, İktisat ve Maliye bölümleri.</p>
+                </div>
+                <div class="fakulte-kart">
+                    <h3>Mühendislik Fakültesi</h3>
+                    <p>Bilgisayar, İnşaat, Makine, Elektrik-Elektronik ve daha fazlası.</p>
+                </div>
+                <div class="fakulte-kart">
+                    <h3>Tıp Fakültesi</h3>
+                    <p>Farabi Hastanesi ile güçlü klinik eğitim ve sağlık araştırmaları.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ZORUNLU: Footer -->
+    <footer class="site-footer">
+        <div class="container footer-icerik">
+            <div>
+                <h3>Karadeniz Teknik Üniversitesi</h3>
+                <p>Üniversite Mah. 61080 Ortahisar / Trabzon</p>
+            </div>
+            <div>
+                <p>Telefon: +90 462 377 30 00</p>
+                <p>E-posta: bilgi@ktu.edu.tr</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

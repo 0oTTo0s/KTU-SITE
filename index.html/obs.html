@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Öğrenci Bilgi Sistemi (OBS) | KTÜ</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-icerik">
+            
+            <!-- SOL: Logo + Başlık + Keşfet Açılır Menüsü -->
+            <div class="header-sol">
+                <a href="index.html" class="logo">
+                    <img src="img/ktu-logo.png" alt="KTÜ Logosu" class="logo-img">
+                    <span class="logo-kisaltma">KTÜ</span>
+                    <span class="logo-metin">KARADENİZ TEKNİK<br>ÜNİVERSİTESİ</span>
+                </a>
+
+                <div class="acilir-menu">
+                    <button class="acilir-btn" type="button">Keşfet ▾</button>
+                    <ul class="acilir-icerik">
+                        <li><a href="tarihce.html">Kurumsal Tarihçe</a></li>
+                        <li><a href="index.html#fakulteler">Fakülteler Vitrini</a></li>
+                        <li><a href="haberler.html">Haberler ve Duyurular</a></li>
+                        <li><a href="index.html#sayilarla-ktu">Sayılarla KTÜ</a></li>
+                        <li><a href="index.html#hizli-erisim">Hızlı Erişim</a></li>
+                        <li><a href="iletisim.html">İletişim Formu</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- SAĞ: Ana Menü + Sağ Üst Fakülteler Açılır Menüsü -->
+            <div class="header-sag">
+                <nav class="ana-menu">
+                    <ul>
+                        <li><a href="index.html">Ana Sayfa</a></li>
+                        <li><a href="tarihce.html">Tarihçe</a></li>
+                        <li><a href="haberler.html">Haberler</a></li>
+                        <li><a href="iletisim.html">İletişim</a></li>
+                    </ul>
+                </nav>
+
+                <!-- Sağ Üst Köşe: Fakülteler Açılır Menüsü -->
+                <div class="fakulte-menu">
+                    <button class="fakulte-btn" type="button">Fakülteler ▾</button>
+                    <ul class="fakulte-menu-icerik">
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ İktisadi ve İdari Bilimler Fak.</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="ybs.html" class="ybs-link">Yönetim Bilişim Sistemleri (YBS)</a></li>
+                                <li><a href="#">İşletme</a></li>
+                                <li><a href="#">İktisat</a></li>
+                                <li><a href="#">Maliye</a></li>
+                                <li><a href="#">Uluslararası İlişkiler</a></li>
+                                <li><a href="#">Ekonometri</a></li>
+                                <li><a href="#">Kamu Yönetimi</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Mühendislik Fakültesi</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Bilgisayar Mühendisliği</a></li>
+                                <li><a href="#">Yazılım Mühendisliği</a></li>
+                                <li><a href="#">Elektrik-Elektronik Müh.</a></li>
+                                <li><a href="#">İnşaat Mühendisliği</a></li>
+                                <li><a href="#">Makine Mühendisliği</a></li>
+                                <li><a href="#">Endüstri Mühendisliği</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Tıp Fakültesi</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Temel Tıp Bilimleri</a></li>
+                                <li><a href="#">Dahili Tıp Bilimleri</a></li>
+                                <li><a href="#">Cerrahi Tıp Bilimleri</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Mimarlık Fakültesi</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Mimarlık</a></li>
+                                <li><a href="#">İç Mimarlık</a></li>
+                                <li><a href="#">Şehir ve Bölge Planlama</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Fen Fakültesi</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Matematik</a></li>
+                                <li><a href="#">Fizik</a></li>
+                                <li><a href="#">Kimya</a></li>
+                                <li><a href="#">Biyoloji</a></li>
+                                <li><a href="#">İstatistik ve Bilgisayar Bil.</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Edebiyat Fakültesi</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Türk Dili ve Edebiyatı</a></li>
+                                <li><a href="#">Tarih</a></li>
+                                <li><a href="#">İngiliz Dili ve Edebiyatı</a></li>
+                                <li><a href="#">Psikoloji</a></li>
+                                <li><a href="#">Sosyoloji</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Orman Fakültesi</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Orman Mühendisliği</a></li>
+                                <li><a href="#">Orman Endüstri Müh.</a></li>
+                                <li><a href="#">Peyzaj Mimarlığı</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Diş Hekimliği Fakültesi</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Klinik Bilimler</a></li>
+                                <li><a href="#">Temel Bilimler</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Eczacılık Fakültesi</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Temel Eczacılık Bilimleri</a></li>
+                                <li><a href="#">Eczacılık Meslek Bilimleri</a></li>
+                                <li><a href="#">Eczacılık Teknolojisi</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Sağlık Bilimleri Fakültesi</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Hemşirelik</a></li>
+                                <li><a href="#">Sağlık Yönetimi</a></li>
+                                <li><a href="#">Beslenme ve Diyetetik</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Sürmene Deniz Bilimleri Fak.</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Deniz Ulaştırma İşletme Müh.</a></li>
+                                <li><a href="#">Gemi İnşaatı ve Mak. Müh.</a></li>
+                                <li><a href="#">Denizcilik İşletmeleri Yön.</a></li>
+                            </ul>
+                        </li>
+                        <li class="fakulte-item">
+                            <button class="fakulte-item-btn" type="button">◂ Of Teknoloji Fakültesi</button>
+                            <ul class="bolum-listesi">
+                                <li><a href="#">Yazılım Mühendisliği</a></li>
+                                <li><a href="#">Enerji Sistemleri Müh.</a></li>
+                                <li><a href="#">Elektronik ve Haberleşme Müh.</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+   <main>
+        <section class="sayfa-baslik">
+            <div class="container">
+                <span class="ust-baslik">HIZLI ERİŞİM</span>
+                <h1>Öğrenci Bilgi Sistemi (OBS)</h1>
+                <p>Ders kaydı, sınav sonuçları, devamsızlık ve e-imzalı belge işlemleri.</p>
+            </div>
+        </section>
+
+        <section class="bolum container">
+            <!-- Üst 3'lü Kartlar (Kütüphane sayfası gibi) -->
+            <div class="grid-3">
+                <div class="fakulte-kart">
+                    <h3>Ders Kaydı & Ekle-Sil</h3>
+                    <p>Her dönem başında ders seçimlerinizi yapabilir ve danışman onay durumunu anlık takip edebilirsiniz.</p>
+                </div>
+                <div class="fakulte-kart">
+                    <h3>Not & GANO Takibi</h3>
+                    <p>Vize, final ve bütünleme notlarınızı görüntüleyip dönemlik ve genel not ortalamanızı hesaplayabilirsiniz.</p>
+                </div>
+                <div class="fakulte-kart">
+                    <h3>E-İmzalı Belgeler</h3>
+                    <p>Öğrenci belgesi ve transkript (not dökümü) taleplerinizi sistem üzerinden barkodlu olarak alabilirsiniz.</p>
+                </div>
+            </div>
+
+            <!-- Alt Kısım: Solda Tablo, Sağda Giriş Kartı -->
+            <div class="iletisim-grid ybs-kartlar">
+                <div>
+                    <h2>OBS İşlem Modülleri</h2>
+                    <div class="tablo-kapsayici">
+                        <table class="modern-tablo">
+                            <thead>
+                                <tr>
+                                    <th>Modül</th>
+                                    <th>Açıklama</th>
+                                    <th>Durum</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Ders Kayıt Ekranı</strong></td>
+                                    <td>Dönemlik ders seçimi ve onay</td>
+                                    <td><span class="rozet rozet-bahar">Aktif</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Sınav Sonuçları</strong></td>
+                                    <td>Vize / Final not görüntüleme</td>
+                                    <td><span class="rozet rozet-bahar">Aktif</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Devamsızlık Durumu</strong></td>
+                                    <td>Haftalık ders katılım takibi</td>
+                                    <td><span class="rozet rozet-bahar">Aktif</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Belge Talebi</strong></td>
+                                    <td>Transkript ve öğrenci belgesi</td>
+                                    <td><span class="rozet rozet-guz">7/24 Açık</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <form class="obs-giris-karti" action="#" method="post">
+                    <h2>Öğrenci Girişi</h2>
+                    <div class="form-grup">
+                        <label for="ogr-no">Öğrenci Numarası</label>
+                        <input type="text" id="ogr-no" name="ogr-no" required placeholder="Örn: 412345">
+                    </div>
+                    <div class="form-grup">
+                        <label for="ogr-sifre">Şifre</label>
+                        <input type="password" id="ogr-sifre" name="ogr-sifre" required placeholder="••••••••">
+                    </div>
+                    <button type="submit" class="btn btn-ana">Sisteme Giriş Yap</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-icerik">
+            <div>
+                <h3>Karadeniz Teknik Üniversitesi</h3>
+                <p>Üniversite Mah. 61080 Ortahisar / Trabzon</p>
+            </div>
+            <div>
+                <p>Telefon: +90 462 377 30 00</p>
+                <p>E-posta: bilgi@ktu.edu.tr</p>
+            </div>
+        </div>
+    </footer>
+<script src="js/script.js"></script>
+</body>
+</html>
